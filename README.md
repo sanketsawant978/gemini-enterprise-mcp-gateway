@@ -75,8 +75,8 @@ The project uses a clean, flat directory structure optimized for readability and
 Clone the repository and set up your environment:
 
 ```bash
-git clone [https://github.com/](https://github.com/)<YOUR-GITHUB-HANDLE>/gemini-byomcp-cloudrun-gateway.git
-cd gemini-byomcp-cloudrun-gateway
+git clone [https://github.com/](https://github.com/)<YOUR-GITHUB-HANDLE>/gemini-enterprise-mcp-gateway.git
+cd gemini-enterprise-mcp-gateway
 
 # Set up local environment variables
 cp .env.example .env
